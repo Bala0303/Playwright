@@ -15,6 +15,8 @@ public class PlaywrightAlerts {
 //        page.click("#alertButton");
         page.locator("#alertButton").click();
 
+        //test
+        //testBranch2
         page.onDialog(dialog -> {
             System.out.println(dialog.message());
             dialog.accept();
