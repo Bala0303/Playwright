@@ -16,7 +16,7 @@ public class PlaywrightAlerts {
         page.locator("#alertButton").click();
 
         //test
-        //testBranch2
+        //testBranch2 and check the pull
         page.onDialog(dialog -> {
             System.out.println(dialog.message());
             dialog.accept();
