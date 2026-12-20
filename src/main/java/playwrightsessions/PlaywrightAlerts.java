@@ -22,7 +22,7 @@ public class PlaywrightAlerts {
             dialog.accept();
         });
 
-        //git testBranch1
+        //git testBranch1 and Master
 //        page.close();
 //        browser.close();
 //        playwright.close();
